@@ -19,7 +19,7 @@ In fiecare etapa a **SDLC (Software Development Life Cycle)**, am inclus si test
 
 1. **Planificare si Analiza** - Stabilirea criteriilor de testare si definirea vaga a scenariilor de test.
 2. **Dezvoltare si Design** - Testare individuala realizata de fiecare dezvoltator pentru verificarea functionalitatii feature-ului implementat.
-3. **Testare** - Dupa ce dezvoltatorul valideaza implementarea, alti doi membri ai echipei testeaza feature-ul, impreuna cu o regresie pentru a verifica impactul asupra altor zone ale jocului.
+3. **Testare** - Dupa ce dezvoltatorul valideaza implementarea, alti doi membrii ai echipei testeaza feature-ul, impreuna cu o regresie pentru a verifica impactul asupra altor zone ale jocului.
 4. **Mentenanta** - Regresii saptamanale efectuate de un membru al echipei pentru a detecta eventuale probleme.
 
 ---
