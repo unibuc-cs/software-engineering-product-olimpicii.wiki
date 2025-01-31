@@ -4,11 +4,11 @@ Math Runner is a fast-paced runner game where the player controls a leader of so
 
 The game features:
 
-*Real-time deci sion-making to choose the best mathematical gates.
+* Real-time deci sion-making to choose the best mathematical gates.
 * Dynamic enemy encounters, requiring both strategic planning and reflexes.
 * Shooting mechanics that allow players to destroy obstacles.
 * Procedural platform generation, ensuring varied gameplay.
-
+## UML diagram
 ```mermaid
 classDiagram
     class EnemyBehaviour {
@@ -133,7 +133,7 @@ classDiagram
 
 ```
 
-# Math Runner - System Context Diagram
+## Math Runner - System Context Diagram
 
 ```mermaid
 graph LR
@@ -147,6 +147,7 @@ graph LR
 
   u -->|<div style='color: #FFD700; font-weight: bold;'>Uses</div>| ss
 ```
+##Container Diagram
 ```mermaid
 graph LR
   linkStyle default fill:#ffffff
@@ -173,7 +174,7 @@ graph LR
     4-. "<div>Saves to and loads from</div><div style='font-size: 70%'></div>" .->5
   end
 ```
-
+##Component diagram
 ```mermaid
 graph TB
     subgraph Native_Application [Math Runner]
@@ -229,3 +230,6 @@ graph TB
     operation_type --> checkpoint_gate
 
 ```
+##Overview diagram
+![](https://github.com/unibuc-cs/software-engineering-product-olimpicii/blob/main/Images/diagrama%201.png)
+
