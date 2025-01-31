@@ -60,3 +60,25 @@ Public Disponibil? | Nu | Doar pentru testeri | Da
 <p>Pipeline-ul de CI/CD asigura un <strong>proces eficient si automatizat</strong> de dezvoltare si lansare a versiunilor jocului. Acesta permite livrarea rapida a actualizarilor, testarea riguroasa si distribuirea usoara catre utilizatori.</p></body></html><!--EndFragment-->
 </body>
 </html>
+
+Configurarea Specifica a Pipeline-ului CI/CD
+
+Pipeline-ul CI/CD a fost configurat pentru a automatiza diferite etape de testare si implementare:
+
+Teste Unitare
+
+Testele automate au fost rulate de fiecare data cand codul nou a fost impins in branch-ul de dezvoltare.
+
+S-a utilizat Unity's Test Framework (sau un alt instrument de testare) pentru a asigura functionarea corecta a partilor individuale ale codului jocului.
+
+Teste de Build
+
+La fiecare commit, proiectul a fost construit pentru a verifica daca modificarile nu au afectat integritatea build-ului.
+
+S-au utilizat instrumente precum game-ci/unity-builder pentru a automatiza procesul de build in cadrul pipeline-ului CI, asigurand integrarea continua si reducand interventia manuala.
+
+Teste cu Utilizatori
+
+La fiecare doua saptamani, un grup de studenti a testat manual jocul, oferind feedback asupra bug-urilor, problemelor de gameplay si sugestiilor de functionalitate.
+
+Aceste teste s-au axat pe experienta utilizatorului, asigurandu-se ca jocul este atractiv, lipsit de bug-uri si placut de jucat.
