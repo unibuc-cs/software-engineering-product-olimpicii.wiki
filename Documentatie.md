@@ -61,7 +61,7 @@ Scopul jocului este de a ajunge cat mai departe, iar scorul se bazeaza pe distan
 
 ## Demo
 
-Demo al jocului[link YouTube](https://youtu.be/wX3qRsKyfOE).
+Demo al jocului [link YouTube](https://youtu.be/wX3qRsKyfOE).
 
 ---
 
