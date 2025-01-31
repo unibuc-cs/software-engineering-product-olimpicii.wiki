@@ -68,10 +68,7 @@ Public Disponibil? | Nu | Doar pentru testeri | Da
 <li><strong>Unity Test Framework</strong> (sau un alt instrument de testare) este utilizat pentru a verifica functionarea corecta a partilor individuale din codul jocului.</li>
 </ul>
 
-
-https://github.com/unibuc-cs/software-engineering-product-olimpicii/blob/main/Images/is.png?raw=true
-![](Images/is.png)
-
+![](https://github.com/unibuc-cs/software-engineering-product-olimpicii/blob/main/Images/is.png?raw=true)
 
 
 <h3><strong>Teste de Build:</strong></h3>
