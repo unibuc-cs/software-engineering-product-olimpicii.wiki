@@ -5,4 +5,5 @@ Cuprins:
 - [QA](wiki/QA)
 - [CI CD](wiki/CI-CD)
 - [Design | Architectural Description](wiki/Design-|-Architectural-Description)
+- [Security Analysis](wiki/Security-Analysis)
     
