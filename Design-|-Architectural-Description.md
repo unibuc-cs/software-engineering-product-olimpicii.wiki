@@ -1,14 +1,22 @@
-# Math Runner - Design & Architecture
-## Overview
-Math Runner is a fast-paced runner game where the player controls a leader of soldiers, dynamically increasing their army by passing through mathematical operation gates. Inspired by Top War ads, the goal is to make strategic choices to maximize your army's size and survive until the end.
+# Math Runner - Design & Arhitectură
 
-The game features:
+## Prezentare Generală
 
-* Real-time deci sion-making to choose the best mathematical gates.
-* Dynamic enemy encounters, requiring both strategic planning and reflexes.
-* Shooting mechanics that allow players to destroy obstacles.
-* Procedural platform generation, ensuring varied gameplay.
-## UML diagram
+**Math Runner** este un joc de tip runner rapid, în care jucătorul controlează un lider de soldați, mărindu-și armata prin trecerea prin porți cu operații matematice. Inspirat de reclamele pentru **Top War**, obiectivul este să iei decizii strategice pentru a maximiza dimensiunea armatei și a supraviețui până la final.
+
+Caracteristicile jocului:
+
+* Luarea deciziilor în timp real pentru a alege cele mai bune porți matematice.
+* Întâlniri dinamice cu inamicii, care necesită atât strategie, cât și reflexe rapide.
+* Mecanici de tragere care permit distrugerea obstacolelor.
+* Generare procedurală a platformelor, asigurând o experiență de joc variată.
+
+---
+
+## 1. Diagrama UML
+
+Această secțiune prezintă **clasele de bază** care definesc **logica jocului**. Diagrama de mai jos ilustrează relațiile dintre diferitele componente, inclusiv **jucătorul, inamicii, porțile, mecanicile de tragere și gestionarea jocului**.
+
 ```mermaid
 classDiagram
     class EnemyBehaviour {
@@ -133,7 +141,18 @@ classDiagram
 
 ```
 
-## Math Runner - System Context Diagram
+### Componente principale:
+- **EnemyBehaviour & EnemyController**: Controlează generarea și comportamentul inamicilor.
+- **CheckpointGate & GateOption**: Definirea opțiunilor matematice pentru jucător.
+- **PlayerController & PlayerBehaviour**: Gestionarea mișcării jucătorului, transformărilor și interacțiunilor.
+- **ShootableGate & BulletController**: Implementarea mecanicilor de tragere.
+- **SoldierShoot**: Gestionarea mecanicilor de împușcare pentru unitățile de soldați.
+
+---
+
+## 2. Diagrama Contextului Sistemului
+
+Diagrama contextului sistemului oferă o **privire de ansamblu** asupra modului în care jocul interacționează cu utilizatorul și alte componente ale sistemului.
 
 ```mermaid
 graph LR
@@ -147,7 +166,18 @@ graph LR
 
   u -->|<div style='color: #FFD700; font-weight: bold;'>Uses</div>| ss
 ```
-##Container Diagram
+
+### Elemente principale:
+- **Utilizator**: Jucătorul care interacționează cu jocul.
+- **Sistemul Math Runner**: Entitatea software care rulează jocul.
+- **Fluxul de utilizare**: Jucătorul oferă input, iar jocul procesează acțiunile acestuia.
+
+---
+
+## 3. Diagrama Containerelor
+
+Diagrama containerelor detaliază **componentele majore** din cadrul sistemului **Math Runner**, inclusiv **jucătorul, logica jocului și stocarea locală**.
+
 ```mermaid
 graph LR
   linkStyle default fill:#ffffff
@@ -174,7 +204,18 @@ graph LR
     4-. "<div>Saves to and loads from</div><div style='font-size: 70%'></div>" .->5
   end
 ```
-##Component diagram
+
+### Componente principale:
+- **Aplicația Native (Motorul Unity)**: Rulează jocul.
+- **Elementele aplicației de joc**: Controlează mecanicile de joc, mișcarea jucătorului și comportamentul inamicilor.
+- **Stocare locală**: Salvează și încarcă progresul jucătorului folosind un **fișier JSON criptat**.
+
+---
+
+## 4. Diagrama Componentelor și Relațiilor
+
+Această diagramă oferă o **defalcare detaliată** a elementelor **cheie ale gameplay-ului**, arătând cum **componentele Unity/C#** interacționează pentru a gestiona **acțiunile jucătorului, comportamentul inamicilor, generarea platformelor, scorul și mecanicile de tragere**.
+
 ```mermaid
 graph TB
     subgraph Native_Application [Math Runner]
@@ -230,6 +271,32 @@ graph TB
     operation_type --> checkpoint_gate
 
 ```
-##Overview diagram
+
+### Componente principale:
+- **Player Controller**: Controlează mișcarea, transformările și interacțiunile jucătorului.
+- **Enemy Controller**: Controlează generarea și comportamentul inamicilor.
+- **Checkpoint Gate**: Gestionează alegerile jucătorului și progresul în joc.
+- **Shootable Gate**: Reprezintă obstacole care pot fi distruse.
+- **Platform Manager**: Generează dinamic platforme și gestionează porțile.
+- **Game Manager**: Controlează starea jocului, pauza și repornirea acestuia.
+- **Score Manager**: Actualizează și gestionează scorul jucătorului.
+- **Stocare locală**: Salvează datele jocului în mod securizat.
+
+---
+
+## 5. Diagramă Generală
+
+Aceasta este o **diagramă generală** care oferă o **imagine de ansamblu** a arhitecturii jocului.
+
 ![](https://github.com/unibuc-cs/software-engineering-product-olimpicii/blob/main/Images/diagrama%201.png)
+
+---
+
+## Concluzie
+
+Această documentație oferă o **prezentare clară și detaliată** a **arhitecturii jocului Math Runner**, incluzând **relațiile dintre clase, contextul sistemului, containerele și componentele esențiale**. Prin aplicarea acestor principii arhitecturale, jocul rămâne **scalabil, ușor de întreținut și oferă o experiență de joc dinamică**.
+
+Pentru detalii suplimentare, consultați:
+- **[Cod sursă](your-repo-link-here)**
+- **[Documentația mecanicilor de joc](your-docs-link-here)**
 
