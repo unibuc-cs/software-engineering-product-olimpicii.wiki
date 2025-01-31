@@ -66,7 +66,7 @@ Public Disponibil? | Nu | Doar pentru testeri | Da
 <li>Testele automate sunt rulate de fiecare data cand un nou cod este impins in ramura de dezvoltare.</li>
 <li><strong>Unity Test Framework</strong> (sau un alt instrument de testare) este utilizat pentru a verifica functionarea corecta a partilor individuale din codul jocului.</li>
 </ul>
-![is](https://github.com/user-attachments/assets/ed6c82d3-a80e-40bb-b8b9-08b4f4380ac4)
+
 
 
 <h3><strong>Teste de Build:</strong></h3>
