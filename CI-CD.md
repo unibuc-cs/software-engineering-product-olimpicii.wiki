@@ -70,8 +70,7 @@ Public Disponibil? | Nu | Doar pentru testeri | Da
 
 
 
-
-
+![img](images/is.png)
 
 
 
