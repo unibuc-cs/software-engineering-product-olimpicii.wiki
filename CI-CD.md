@@ -1,6 +1,56 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-pm-slice="1 1 []"><span><strong>CI/CD pentru Proiectul Unity</strong></span></h1><h2><span><strong>Descriere</strong></span></h2><p><span>Acest document descrie pipeline-ul de </span><span><strong>Continuous Integration (CI)</strong></span><span> si </span><span><strong>Continuous Deployment/Delivery (CD)</strong></span><span> utilizat in proiectul Unity, asigurand un proces automatizat de construire, testare si publicare a versiunilor jocului.</span></p><h2><span><strong>Scopul Implementarii CI/CD</strong></span></h2><ul data-spread="false"><li><p><span><strong>Automatizarea procesului de build</strong></span><span> – Generarea unei versiuni executabile la fiecare commit sau pull request.</span></p></li><li><p><span><strong>Testare automata</strong></span><span> – Rularea testelor unitare pentru verificarea functionalitatilor.</span></p></li><li><p><span><strong>Deployment automatizat</strong></span><span> – Publicarea versiunilor stabile in medii de staging si productie.</span></p></li></ul><h2><span><strong>Tehnologii Utilizate</strong></span></h2><ul data-spread="false"><li><p><span><strong>GitHub Actions</strong></span><span> – Platforma principala pentru CI/CD.</span></p></li><li><p><span><strong>game-ci/unity-builder</strong></span><span> – Automatizarea build-urilor pentru Unity.</span></p></li><li><p><span><strong>Windows GitHub-Hosted Runners</strong></span><span> – Masini virtuale pentru rularea pipeline-ului.</span></p></li><li><p><span><strong>Testare unitara cu Unity Test Framework</strong></span><span> – Asigurarea calitatii codului.</span></p></li><li><p><span><strong>Publicare automata pe Itch.io/GitHub Releases</strong></span><span> – Distributia versiunilor finale.</span></p></li></ul><h2><span><strong>Mediile Utilizate in CI/CD</strong></span></h2><h3><span><strong>1. Development (Dev)</strong></span></h3><ul data-spread="false"><li><p><span>Dezvoltare si testare initiala.</span></p></li><li><p><span>Cod in faza de modificare frecventa.</span></p></li><li><p><span>Build de tip </span><span><strong>Debug</strong></span><span>, utilizat pentru debugging si depanare.</span></p></li><li><p><span>Jucatorii nu au acces la acest mediu.</span></p></li></ul><h3><span><strong>2. Staging</strong></span></h3><ul data-spread="false"><li><p><span>Mediu de testare inainte de lansare.</span></p></li><li><p><span>Build de tip </span><span><strong>Release</strong></span><span>, dar inca in verificare.</span></p></li><li><p><span>Teste unitare si de gameplay pentru stabilitate.</span></p></li><li><p><span>Simuleaza mediul de productie pentru detectarea bug-urilor.</span></p></li></ul><h3><span><strong>3. Production (Prod)</strong></span></h3><ul data-spread="false"><li><p><span>Mediu final, destinat utilizatorilor.</span></p></li><li><p><span>Versiuni complet testate si optimizate.</span></p></li><li><p><span>Publicare automata a versiunilor stabile.</span></p></li><li><p><span>Fara debugging activ.</span></p></li></ul><h2><span><strong>Etapele Pipeline-ului CI/CD</strong></span></h2><ol data-spread="false" start="1"><li><p><span><strong>Obtinerea codului sursa</strong></span><span> – Cloneaza repository-ul.</span></p></li><li><p><span><strong>Setarea mediului</strong></span><span> – Instaleaza dependintele Unity.</span></p></li><li><p><span><strong>Compilarea codului</strong></span><span> – Rularea Unity Build Script.</span></p></li><li><p><span><strong>Rularea testelor unitare</strong></span><span> – Validarea functionalitatilor jocului.</span></p></li><li><p><span><strong>Publicarea rezultatelor testelor</strong></span><span> – Incarcare in GitHub Actions.</span></p></li><li><p><span><strong>Arhivare si creare Release</strong></span><span> – Generare fisier .zip cu build-ul final.</span></p></li><li><p><span><strong>Distribuire pe platforme</strong></span><span> – Publicare pe Itch.io/GitHub Releases.</span></p></li></ol><h2><span><strong>Diferente intre medii</strong></span></h2>
+<!--StartFragment--><html><head></head><body><h1><strong>CI/CD pentru Proiectul Unity</strong></h1>
+<h2><strong>Descriere</strong></h2>
+<p>Acest document descrie pipeline-ul de <strong>Continuous Integration (CI)</strong> si <strong>Continuous Deployment/Delivery (CD)</strong> utilizat in proiectul Unity, asigurand un proces automatizat de construire, testare si publicare a versiunilor jocului.</p>
+<h2><strong>Scopul Implementarii CI/CD</strong></h2>
+<ul>
+<li><strong>Automatizarea procesului de build</strong> – Generarea unei versiuni executabile la fiecare commit sau pull request.</li>
+<li><strong>Testare automata</strong> – Rularea testelor unitare pentru verificarea functionalitatilor.</li>
+<li><strong>Deployment automatizat</strong> – Publicarea versiunilor stabile in medii de staging si productie.</li>
+</ul>
+<h2><strong>Tehnologii Utilizate</strong></h2>
+<ul>
+<li><strong>GitHub Actions</strong> – Platforma principala pentru CI/CD.</li>
+<li><strong>game-ci/unity-builder</strong> – Automatizarea build-urilor pentru Unity.</li>
+<li><strong>Windows GitHub-Hosted Runners</strong> – Masini virtuale pentru rularea pipeline-ului.</li>
+<li><strong>Testare unitara cu Unity Test Framework</strong> – Asigurarea calitatii codului.</li>
+<li><strong>Publicare automata pe Itch.io/GitHub Releases</strong> – Distributia versiunilor finale.</li>
+</ul>
+<h2><strong>Mediile Utilizate in CI/CD</strong></h2>
+<h3><strong>1. Development (Dev)</strong></h3>
+<ul>
+<li>Dezvoltare si testare initiala.</li>
+<li>Cod in faza de modificare frecventa.</li>
+<li>Build de tip <strong>Debug</strong>, utilizat pentru debugging si depanare.</li>
+<li>Jucatorii nu au acces la acest mediu.</li>
+</ul>
+<h3><strong>2. Staging</strong></h3>
+<ul>
+<li>Mediu de testare inainte de lansare.</li>
+<li>Build de tip <strong>Release</strong>, dar inca in verificare.</li>
+<li>Teste unitare si de gameplay pentru stabilitate.</li>
+<li>Simuleaza mediul de productie pentru detectarea bug-urilor.</li>
+</ul>
+<h3><strong>3. Production (Prod)</strong></h3>
+<ul>
+<li>Mediu final, destinat utilizatorilor.</li>
+<li>Versiuni complet testate si optimizate.</li>
+<li>Publicare automata a versiunilor stabile.</li>
+<li>Fara debugging activ.</li>
+</ul>
+<h2><strong>Etapele Pipeline-ului CI/CD</strong></h2>
+<ol>
+<li><strong>Obtinerea codului sursa</strong> – Cloneaza repository-ul.</li>
+<li><strong>Setarea mediului</strong> – Instaleaza dependintele Unity.</li>
+<li><strong>Compilarea codului</strong> – Rularea Unity Build Script.</li>
+<li><strong>Rularea testelor unitare</strong> – Validarea functionalitatilor jocului.</li>
+<li><strong>Publicarea rezultatelor testelor</strong> – Incarcare in GitHub Actions.</li>
+<li><strong>Arhivare si creare Release</strong> – Generare fisier .zip cu build-ul final.</li>
+<li><strong>Distribuire pe platforme</strong> – Publicare pe Itch.io/GitHub Releases.</li>
+</ol>
+<h2><strong>Diferente intre medii</strong></h2>
+
 Caracteristica | Development (Dev) | Staging | Production
 -- | -- | -- | --
 Tip de Build | Debug | Release | Release optimizat
@@ -8,6 +58,8 @@ Nivel de Testare | Minimala | Extinsa | Complet verificata
 Stabilitate | Instabil | Relativ stabil | Foarte stabil
 Public Disponibil? | Nu | Doar pentru testeri | Da
 
-<h2><span><strong>Concluzie</strong></span></h2><p><span>Pipeline-ul de CI/CD asigura un </span><span><strong>proces eficient si automatizat</strong></span><span> de dezvoltare si lansare a versiunilor jocului. Acesta permite livrarea rapida a actualizarilor, testarea riguroasa si distribuirea usoara catre utilizatori.</span></p><!--EndFragment-->
+
+<h2><strong>Concluzie</strong></h2>
+<p>Pipeline-ul de CI/CD asigura un <strong>proces eficient si automatizat</strong> de dezvoltare si lansare a versiunilor jocului. Acesta permite livrarea rapida a actualizarilor, testarea riguroasa si distribuirea usoara catre utilizatori.</p></body></html><!--EndFragment-->
 </body>
 </html>
