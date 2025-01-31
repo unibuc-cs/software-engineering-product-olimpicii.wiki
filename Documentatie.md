@@ -6,7 +6,64 @@ Jocul este conceput pentru a oferi o experienta dinamica si strategica, unde fie
 
 Scopul jocului este de a ajunge cat mai departe, iar scorul se bazeaza pe distanta parcursa. Soldatii sunt controlati folosind tastele A si D, permitand miscare stanga-dreapta.
 
+---## Cerinte pentru Dezvoltator
+
+1. **Moduri de joc**
+   - Jocul va avea un mod single-player bazat pe progresul jucatorului printr-un mediu procedurally generated, infruntand obstacole si inamici care devin tot mai dificili.
+   - Jocul va include multiple tipuri de checkpoint (găuri matematice, bariere destructibile sau efecte negative) care sunt alese de jucator pe parcursul sesiunii.
+
+2. **Salvarea scorurilor**
+   - Jocul trebuie sa permita salvarea scorurilor obtinute pe parcursul sesiunii si sa afiseze scorul maxim atins, oferind o functionalitate de comparare a scorurilor pe sesiuni multiple.
+   - Istoricul scorurilor trebuie sa fie accesibil in meniul principal sau in sectiunea dedicata de scoruri.
+
+3. **Generare Procedurala**
+   - Jocul va genera harti procedurale pentru fiecare sesiune, astfel incat fiecare sesiune va oferi o experienta unica.
+   - Obiectele, inamicii si barierele vor fi plasate aleatoriu pe harta generata.
+
+4. **Mecanici de joc si Interactiune**
+   - Jucatorul va lua decizii strategice la portile matematice sau la bariera destructibila, alegand intre optiuni ce vor modifica numarul de soldati sau conditiile de joc.
+   - Mecanica de crestere a soldatilor prin colectarea lor pe parcursul jocului, iar fiecare 10 soldati vor deveni super soldati care vor ajuta la distrugerea inamicilor.
+   - Bariere destructibile vor oferi o alegere intre a le distruge (cu costuri) sau a accepta un efect negativ garantat.
+
+5. **Performanta si Tehnologii**
+   - Jocul va fi dezvoltat folosind Unity si C#, iar pentru redarea graficii si simularea mediului, se va utiliza OpenGL sau DirectX, in functie de platforma.
+   - Performanta jocului va trebui sa fie optimizata pentru a asigura un minim de 30 FPS pe configuratii medii de sistem.
+   - Implementarea unui sistem de salvare locala (folosind fisiere sau o baza de date simpla pentru scoruri si progres) este esentiala.
+
+6. **Usurinta in Folosire**
+   - Interfata utilizatorului (UI) va fi simpla, intuitiva si va include un meniu de optiuni, scoruri si progres.
+
+7. **Pipeline CI/CD pentru Testare si Livrare**
+   - Trebuie sa existe un pipeline CI/CD pentru automatizarea livrarii si testarii produsului, astfel incat jocul sa fie usor de implementat, testat si actualizat pe diverse platforme.
+
+## Cerinte pentru Utilizator
+
+1. **Timp de Incarcare**
+   - Jocul trebuie sa se incarce in maxim 5 secunde de la deschiderea aplicatiei.
+
+2. **Suport pentru Performanta**
+   - Jocul trebuie sa ruleze la un minim de 30 FPS pe majoritatea sistemelor, fara probleme de performanta, chiar si in momentele de intensitate mare a jocului (ex. valuri mari de inamici).
+
+3. **Compatibilitate**
+   - Jocul va fi compatibil cu sistemele de operare Windows.
+   - Nu sunt necesare cerinte hardware speciale, insa jocul ar trebui sa ruleze bine pe configuratii standard de PC.
+
+4. **Interfata Usor de Folosit**
+   - Jocul trebuie sa aiba o interfata prietenoasa si usor de navigat, cu optiuni clare pentru a incepe jocul, pentru a accesa istoricul scorurilor si pentru a configura optiuni suplimentare.
+   - Informatia privind scorul si progresul trebuie sa fie vizibila in timp real, iar utilizatorii trebuie sa poata accesa cu usurinta meniurile de joc si setarile.
+
+5. **Progres si Feedback Vizual**
+   - Jocul trebuie sa furnizeze feedback vizual clar pentru progresul jucatorului (ex. distanta parcursa, numarul de soldati adunati, modificarile de la portile matematice).
+   - Jucatorul va observa evolutia jocului pe masura ce progreseaza, cu obstacole si inamici care devin mai dificili.
+
 ---
+
+## Demo
+
+Demo al jocului[link YouTube](https://youtu.be/wX3qRsKyfOE).
+
+---
+
 
 ## Features
 
