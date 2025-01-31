@@ -69,8 +69,8 @@ Public Disponibil? | Nu | Doar pentru testeri | Da
 </ul>
 
 
-
-![img](Images/is.png)
+https://github.com/unibuc-cs/software-engineering-product-olimpicii/blob/main/Images/is.png?raw=true
+![](Images/is.png)
 
 
 
