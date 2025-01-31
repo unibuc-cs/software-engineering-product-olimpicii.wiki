@@ -1,19 +1,16 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1><strong>CI/CD pentru Proiectul Unity</strong></h1>
+<!--StartFragment--><html><head></head><body><h1><strong>CI/CD</strong></h1>
 <h2><strong>Descriere</strong></h2>
 <p>Acest document descrie pipeline-ul de <strong>Continuous Integration (CI)</strong> si <strong>Continuous Deployment/Delivery (CD)</strong> utilizat in proiectul Unity, asigurand un proces automatizat de construire, testare si publicare a versiunilor jocului.</p>
 <h2><strong>Scopul Implementarii CI/CD</strong></h2>
 <ul>
-<li><strong>Automatizarea procesului de build</strong> – Generarea unei versiuni executabile la fiecare commit sau pull request.</li>
 <li><strong>Testare automata</strong> – Rularea testelor unitare pentru verificarea functionalitatilor.</li>
 <li><strong>Deployment automatizat</strong> – Publicarea versiunilor stabile in medii de staging si productie.</li>
 </ul>
 <h2><strong>Tehnologii Utilizate</strong></h2>
 <ul>
-<li><strong>GitHub Actions</strong> – Platforma principala pentru CI/CD.</li>
 <li><strong>game-ci/unity-builder</strong> – Automatizarea build-urilor pentru Unity.</li>
-<li><strong>Windows GitHub-Hosted Runners</strong> – Masini virtuale pentru rularea pipeline-ului.</li>
 <li><strong>Testare unitara cu Unity Test Framework</strong> – Asigurarea calitatii codului.</li>
 <li><strong>Publicare automata pe Itch.io/GitHub Releases</strong> – Distributia versiunilor finale.</li>
 </ul>
@@ -45,7 +42,7 @@
 <li><strong>Setarea mediului</strong> – Instaleaza dependintele Unity.</li>
 <li><strong>Compilarea codului</strong> – Rularea Unity Build Script.</li>
 <li><strong>Rularea testelor unitare</strong> – Validarea functionalitatilor jocului.</li>
-<li><strong>Publicarea rezultatelor testelor</strong> – Incarcare in GitHub Actions.</li>
+<li><strong>Publicarea rezultatelor testelor</strong> – Incarcare in GitHub.</li>
 <li><strong>Arhivare si creare Release</strong> – Generare fisier .zip cu build-ul final.</li>
 <li><strong>Distribuire pe platforme</strong> – Publicare pe Itch.io/GitHub Releases.</li>
 </ol>
