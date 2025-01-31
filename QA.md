@@ -64,6 +64,5 @@ In fiecare etapa a **SDLC (Software Development Life Cycle)**, am inclus si test
 
 ---
 
-### Concluzie
-Acest plan de testare asigura functionarea corecta a jocului, optimizarea resurselor si o experienta fluida pentru utilizatori. Procesul de testare este iterativ si continuu, cu ajustari periodice pentru mentinerea calitatii produsului final.
+
 
