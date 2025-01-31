@@ -5,6 +5,7 @@
 <p>Acest document descrie pipeline-ul de <strong>Continuous Integration (CI)</strong> si <strong>Continuous Deployment/Delivery (CD)</strong> utilizat in proiectul Unity, asigurand un proces automatizat de construire, testare si publicare a versiunilor jocului.</p>
 <h2><strong>Scopul Implementarii CI/CD</strong></h2>
 <ul>
+
 <li><strong>Automatizarea procesului de build</strong> – Generarea unei versiuni executabile la fiecare commit sau pull request.</li>
 <li><strong>Testare automata</strong> – Rularea testelor unitare pentru verificarea functionalitatilor.</li>
 <li><strong>Deployment automatizat</strong> – Publicarea versiunilor stabile in medii de staging si productie.</li>
@@ -66,6 +67,7 @@ Public Disponibil? | Nu | Doar pentru testeri | Da
 <li>Testele automate sunt rulate de fiecare data cand un nou cod este impins in ramura de dezvoltare.</li>
 <li><strong>Unity Test Framework</strong> (sau un alt instrument de testare) este utilizat pentru a verifica functionarea corecta a partilor individuale din codul jocului.</li>
 </ul>
+![ime](https://github.com/user-attachments/assets/634c5f98-b6e4-4eb3-bc29-4830795ea218)
 
 
 
