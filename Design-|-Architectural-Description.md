@@ -292,11 +292,5 @@ Aceasta este o **diagramă generală** care oferă o **imagine de ansamblu** a a
 
 ---
 
-## Concluzie
 
-Această documentație oferă o **prezentare clară și detaliată** a **arhitecturii jocului Math Runner**, incluzând **relațiile dintre clase, contextul sistemului, containerele și componentele esențiale**. Prin aplicarea acestor principii arhitecturale, jocul rămâne **scalabil, ușor de întreținut și oferă o experiență de joc dinamică**.
-
-Pentru detalii suplimentare, consultați:
-- **[Cod sursă](your-repo-link-here)**
-- **[Documentația mecanicilor de joc](your-docs-link-here)**
 
