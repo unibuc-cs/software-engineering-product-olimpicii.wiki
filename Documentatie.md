@@ -6,7 +6,8 @@ Jocul este conceput pentru a oferi o experienta dinamica si strategica, unde fie
 
 Scopul jocului este de a ajunge cat mai departe, iar scorul se bazeaza pe distanta parcursa. Soldatii sunt controlati folosind tastele A si D, permitand miscare stanga-dreapta.
 
----## Cerinte pentru Dezvoltator
+---
+## Cerinte pentru Dezvoltator
 
 1. **Moduri de joc**
    - Jocul va avea un mod single-player bazat pe progresul jucatorului printr-un mediu procedurally generated, infruntand obstacole si inamici care devin tot mai dificili.
